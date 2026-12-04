@@ -30,12 +30,12 @@
 
 ### 💡 **Quote of the Day**
 <!-- DAILY_QUOTE_START -->
-> *"Make it work, make it right, make it fast."* — Kent Beck
+> *"The best way to predict the future is to invent it."* — Alan Kay
 <!-- DAILY_QUOTE_END -->
 
 ### 🧠 **Fun Fact**
 <!-- DAILY_FACT_START -->
-> Over half of all websites use JavaScript in the browser.
+> The first website is still online and was published by Tim Berners-Lee in 1991.
 <!-- DAILY_FACT_END -->
 
 </div>
